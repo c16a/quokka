@@ -20,7 +20,6 @@ ureq.workspace = true
 [target.'cfg(target_os = "macos")'.dependencies]
 objc2.workspace = true
 objc2-foundation.workspace = true
-objc2-app-kit.workspace = true
 
 # Media Foundation, the H.264 and HEVC decoder on Windows.
 [target.'cfg(windows)'.dependencies]

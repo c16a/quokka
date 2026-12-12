@@ -19,13 +19,12 @@ egui_system_font_provider = { version = "0.37.0", default-features = false }
 eframe = { version = "0.37.0", default-features = false, features = ["wgpu", "default_fonts", "accesskit", "clipboard", "links", "system_fonts"] }
 lofty = { version = "0.25.5", default-features = false, features = ["id3v2_compression_support"] }
 rayon = { version = "1.12.0", default-features = false }
-notify = { version = "8.2.1", default-features = false, features = ["macos_fsevent"] }
+notify = { version = "8.2.2", default-features = false, features = ["macos_fsevent"] }
 image = { version = "0.25.10", default-features = false, features = ["jpeg", "png"] }
 rfd = { version = "0.17.2", default-features = false }
-flate2 = { version = "1.1.10", default-features = false, features = ["rust_backend"] }
+flate2 = { version = "1.1.11", default-features = false, features = ["rust_backend"] }
 objc2 = { version = "0.6.5", default-features = false }
 objc2-foundation = { version = "0.3.2", default-features = false, features = ["std", "NSArray", "NSEnumerator", "NSDate", "NSGeometry", "NSLocale", "NSNotification", "NSObject", "NSProcessInfo", "NSRunLoop", "NSString", "NSTimer"] }
-objc2-app-kit = { version = "0.3.2", default-features = false, features = ["std", "NSApplication", "NSButton", "NSColor", "NSControl", "NSEvent", "NSGraphics", "NSResponder", "NSSlider", "NSTextField", "NSView", "NSWindow", "NSRunningApplication", "NSWindowController", "NSScreen", "NSAccessibilityConstants", "NSImage"] }
 objc2-metal = { version = "0.3.2", default-features = false, features = ["std", "MTLDevice", "MTLTexture"] }
 lru = { version = "0.19.0", default-features = false }
 rusty_vp9 = { version = "0.1.3", default-features = false }
@@ -40,7 +39,7 @@ serde_json = { version = "1.0.154", default-features = false, features = ["std"]
 symphonia-adapter-opus-rs = { version = "0.1.1" }
 tempfile = { version = "3.27.0", default-features = false, features = ["getrandom"] }
 thiserror = { version = "2.0.21", default-features = false, features = ["std"] }
-ureq = { version = "3.4.0", default-features = false, features = ["rustls", "gzip"] }
+ureq = { version = "3.5.2", default-features = false, features = ["rustls", "gzip"] }
 walkdir = { version = "2.5.0", default-features = false }
 raw-window-handle = { version = "0.6.2", default-features = false }
 windows = { version = "0.62.2", default-features = false, features = ["Win32_Foundation", "Win32_Graphics_Direct3D", "Win32_Graphics_Direct3D11", "Win32_Graphics_Dxgi_Common", "Win32_Media_MediaFoundation", "Win32_System_Com"] }
